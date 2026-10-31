@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade - Investimento web</title>
+</head>
+<body>
+    <h1>Investimento web</h1>
+    <h2>Insira as informações</h2>
+
+    <ul>
+        <li>Poupança: <b>0.38% ao mês</b></li>
+        <li>CDI: <b>0.53% ao mês</b></li>
+        <li>Tesouro Direto: <b>0.65% ao mês</b></li>
+    </ul>
+
+    <br>
+    <form action="ServletInvestimento" method="post">
+        <label for="capital">Capital: </label>
+        <input type="number" step="0.01" id="capital" name="txtCapital" required><br>
+
+        <label for="tempo">Tempo (em meses): </label>
+        <input type="number" id="tempo" name="txtTempo" required><br>
+
+        <label for="investimento">Escolha um investimento:</label>
+        <select name="investimento" id="caixaInvestimento" required>
+        <option value="">-- Selecione uma opção --</option>
+        <option value="Poupanca">Poupança</option>
+        <option value="CDI">CDI</option>
+        <option value="TesouroDireto">Tesouro Direto</option>
+        </select>
+        <br><br>
+        <input type="submit" value="Enviar dados">
+    </form>
+</body>
+</html>
