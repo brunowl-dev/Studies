@@ -19,3 +19,4 @@ obj/
 .DS_Store
 Thumbs.db
 *.swp
+.github/
